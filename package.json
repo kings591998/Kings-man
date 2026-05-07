@@ -1,0 +1,17 @@
+{
+  "name": "royal-chat",
+  "version": "1.0.0",
+  "description": "Premium Chat Application with OpenRouter API",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "npm start --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
